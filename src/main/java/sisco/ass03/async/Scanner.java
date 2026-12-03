@@ -2,13 +2,6 @@ package sisco.ass03.async;
 
 import io.vertx.core.Future;
 import io.vertx.core.VerticleBase;
-import io.vertx.core.file.FileSystem;
-import org.apache.pdfbox.Loader;
-import org.apache.pdfbox.pdmodel.PDDocument;
-import sisco.ass03.async.model.PdfInfo;
-
-import java.io.File;
-import java.util.List;
 
 public class Scanner extends VerticleBase {
 
@@ -26,8 +19,6 @@ public class Scanner extends VerticleBase {
 
         return super.start();
     }
-
-    
 
     private void log(String msg) {
         System.out.println("[ " + Thread.currentThread().getName() + " ] " + msg);
