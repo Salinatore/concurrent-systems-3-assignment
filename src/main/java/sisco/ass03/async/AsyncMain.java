@@ -6,9 +6,10 @@ import io.vertx.core.Vertx;
 public class AsyncMain {
 
     public static final int N_WORKERS_MULTIPLAYER = 2;
+    public static final String DEFAULT_PATH = "/Users/gardo/Desktop/Local/Ale/Uni/26-27/Linguaggi/digest/pdfs";
 
     static void main(String[] args) {
-        String dir = args.length > 0 ? args[0] : "/Users/gardo/Desktop/Local/Ale/Uni/26-27/Linguaggi/digest/pdfs";
+        String dir = args.length > 0 ? args[0] : DEFAULT_PATH;
 
         Vertx vertx = Vertx.vertx();
 
